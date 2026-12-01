@@ -1,3 +1,1 @@
-console.log("Hello World");
-console.log("here comes trouble");
-alert("uh-oh!")
+alert("uh-oh from main!");
